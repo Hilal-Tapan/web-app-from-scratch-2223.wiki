@@ -5,7 +5,7 @@
 * [Interface](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
 
 ## Refactor
-* [Google Sheet API](https://github.com/Hilal-Tapan/blok-tech/wiki/Version-Control)
+* [Google Sheet API](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Google-Sheet-API)
 * [States](https://github.com/Hilal-Tapan/blok-tech/wiki/Text-editor)
 * [Refactor Into Modules](https://github.com/Hilal-Tapan/blok-tech/wiki/Command-line)
 
