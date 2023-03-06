@@ -2,7 +2,7 @@
 * [Debriefing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/debriefing)
 * [Wireflow Sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
 * [Breakdown sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
-* [Interface](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
+* [Interface](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Interface)
 
 ## Refactor
 * [Google Sheet API](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Google-Sheet-API)
