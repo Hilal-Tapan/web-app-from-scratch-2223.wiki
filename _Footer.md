@@ -1,0 +1,1 @@
+Minor Web. Communication and multimedia design. Hogeschool van Amsterdam. Hilal tapan. 2023
