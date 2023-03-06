@@ -1,9 +1,8 @@
 ## Hello API
 * [Debriefing](https://github.com/Hilal-Tapan/blok-tech/wiki/concept)
-* [Job Stories](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
-* [Requirements](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
+* [Wireflow Sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
+* [Breakdown sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
 * [Interface](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
-* [Design & Styling](https://github.com/Hilal-Tapan/blok-tech/wiki/design-&-styling)
 
 ## Configuration
 * [Version Control](https://github.com/Hilal-Tapan/blok-tech/wiki/Version-Control)
