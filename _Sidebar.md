@@ -6,7 +6,7 @@
 
 ## Refactor
 * [Google Sheet API](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Google-Sheet-API)
-* [States](https://github.com/Hilal-Tapan/blok-tech/wiki/Text-editor)
+* [States](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/States)
 * [Refactor Into Modules](https://github.com/Hilal-Tapan/blok-tech/wiki/Command-line)
 
 ## Wrapping up
