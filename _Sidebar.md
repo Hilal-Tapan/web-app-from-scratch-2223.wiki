@@ -1,6 +1,6 @@
 ## Hello API
 * [Debriefing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/debriefing)
-* [Sketches](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
+* [Sketches](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Sketches)
 * [Interface](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Interface)
 
 ## Refactor
