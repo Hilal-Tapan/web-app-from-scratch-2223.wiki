@@ -1,5 +1,5 @@
 ## Hello API
-* [Debriefing](https://github.com/Hilal-Tapan/blok-tech/wiki/concept)
+* [Debriefing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/debriefing)
 * [Wireflow Sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/Job-stories)
 * [Breakdown sketch](https://github.com/Hilal-Tapan/blok-tech/wiki/requirements)
 * [Interface](https://github.com/Hilal-Tapan/blok-tech/wiki/interface)
