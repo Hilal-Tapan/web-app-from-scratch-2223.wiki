@@ -1,13 +1,4 @@
-Welcome to the web-app-from-scratch-2223 wiki!
-
-
-
-# Hello API
-* Debriefing
-* Wireflow sketch
-* breakdown sketch
-
-# Refactor
-
-# Wrapping Up
+# Your Daily Web Quotes
+Welkom op de wiki van 'Your Daily Web Quotes'!
+'Your Daily Web Quotes' is een single page app waar je dagelijk
 
