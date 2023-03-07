@@ -8,5 +8,7 @@ Rules:
 * Frameworks are not allowed and micro libraries are discouraged.
 
 
+***
+
 ### My Goals
 For this project I want to challenge myself to get started with javascript. This is not my strongest point but it is something I really want to learn to master. This includes fetching APIs and retrieving them, which I've only done once before. But in principle everything I will learn about javascript is a bonus and very valuable to me.
