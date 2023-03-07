@@ -1,10 +1,11 @@
-Dit heb ik gedaan door middel van de [tutorial](https://github.com/benborgers/opensheet#readme) van Ben Borgers. 
-1. De api is gebasseerd op een Google sheet die ik aanmaak en vervolgens data invul. 
-2. Daarna heb ik deze Google sheet gepubliceerd op het web.
-3. Hierna heb ik er een Json bestand van gemaakt zodat ik het kon toepassen in de back-end.
+I did this using the 'Ben Borgers' [tutorial](https://github.com/benborgers/opensheet#readme).
+
+1. The api is based on a Google sheet that I have to create and then enter data.
+2. Then I published this Google sheet on the web.
+3. After this I made a Json file so that I could use it in the back-end.
 
 ![Voorbeeld](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/blob/main/user-stories/images/ben-borgers.png)
 
-4. Hiervoor heb ik de API link gebruikt uit de tutorial:  ```https://opensheet.elk.sh/spreadsheet_id/tab_name```
-5. Hier heb ik mijn id aan toegevoegd van me Google web sheet: ```https://opensheet.elk.sh/12nr4W-RHpvhnw76MCZZtujYHqP1qIU28ExM4oXQfzys/blad1```
-6. Hieruit ontvang je je json bestand en kan je beginnen met fetchen!
+4. For this I used the API link from the tutorial:   ```https://opensheet.elk.sh/spreadsheet_id/tab_name```
+5. To this I added my id from my Google web sheet:  ```https://opensheet.elk.sh/12nr4W-RHpvhnw76MCZZtujYHqP1qIU28ExM4oXQfzys/blad1```
+6. From this you will receive your json file and you can start fetching!
