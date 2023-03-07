@@ -1,7 +1,7 @@
 ## Hello API
 * [Debriefing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/debriefing)
 * [Sketches](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Sketches)
-* [Interface](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Interface)
+* [High fidelity Sketch](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Interface)
 
 ## Refactor
 * [Google Sheet API](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Google-Sheet-API)
