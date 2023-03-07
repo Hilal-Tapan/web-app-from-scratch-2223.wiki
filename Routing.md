@@ -1,4 +1,4 @@
-### bla
+### Routing in a SPA
 
 
 This project is a single page application. A single page application (SPA) is a web application that loads a single HTML page and dynamically updates its content as the user interacts with the application. Instead of loading new pages every time the user clicks a link or performs an action, the SPA updates the content on the same page.
