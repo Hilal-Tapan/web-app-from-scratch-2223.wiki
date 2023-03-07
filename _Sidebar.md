@@ -9,6 +9,7 @@
 * [Refactor Into Modules](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Refactor-into-modules)
 
 ## Wrapping up
-* [Reflect on work](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Reflect-on-work)
-https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Code-review
+* [Design review](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/design-review)
+* [Code review](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Code-review)
+
 
