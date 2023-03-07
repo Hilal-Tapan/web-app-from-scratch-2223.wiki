@@ -1,5 +1,7 @@
 ### Debrief
-During the Web App From Scratch course, we develop a Single Page App based on a chosen user story in three weeks. This Single Page App is based on data retrieved from an API.
+During the Web App From Scratch course, we develop a Single Page App (SPA) based on a chosen user story in three weeks. This Single Page App is based on data retrieved from an API. 
+
+A single page application is a web application that loads a single HTML page and dynamically updates its content as the user interacts with the application. Instead of loading new pages every time the user clicks a link or performs an action, the SPA updates the content on the same page.
 
 Rules:
 * We write this Single Page App in vanilla HTML, CSS and JS and will work with modules and routing.
