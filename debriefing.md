@@ -1,9 +1,10 @@
 ### Debrief
-In drie weken tijd ontwikkelen wij tijdens de cursus Web App From Scratch een Single Page App op basis van een gekozen user story. Deze Single Page App is gebaseerd op gegevens die worden opgehaald uit een API.
+During the Web App From Scratch course, we develop a Single Page App based on a chosen user story in three weeks. This Single Page App is based on data retrieved from an API.
 
-Eisen:
-* We schrijven deze Single Page App in vanilla HTML, CSS en JS en zullen te werk gaan met modules en routing.
-* Frameworks zijn niet toegestaan en microbibliotheken zijn afgeraden.
+Rules:
+* We write this Single Page App in vanilla HTML, CSS and JS and will work with modules and routing.
+* Frameworks are not allowed and micro libraries are discouraged.
 
-### Mijn leerdoelen
-Voor dit project wil ik mijzelf uitdagen aan de slag te gaan met javascript. Dit is niet mijn sterkste punt maar wel iets wat ik heel graag wil leren beheersen. Hieronder valt ook het fetchen van API's en het ophalen hiervan, wat ik pas een keer eerder heb gedaan. 
+
+### My Goals
+For this project I want to challenge myself to get started with javascript. This is not my strongest point but it is something I really want to learn to master. This includes fetching APIs and retrieving them, which I've only done once before. But in principle everything I will learn about javascript is a bonus and very valuable to me.
