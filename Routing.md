@@ -10,6 +10,8 @@ It would be difficult to design a smooth user experience for your customers with
 
 
 ### Hash based routing
+Hash based routing is the routing I went with. There was a lot of information available about it online which made it very accessible for me to work with it. 
+
 Hash-based routing is a technique used to efficiently route requests to a particular resource or endpoint in a distributed system. In this method, a hash function is used to map the request to a specific server or node in the network.
 
 Here's how it works:
