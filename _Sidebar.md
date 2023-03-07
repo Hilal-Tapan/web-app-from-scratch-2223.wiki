@@ -5,7 +5,7 @@
 
 ## Refactor
 * [Google Sheet API](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Google-Sheet-API)
-* [Routing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/States)
+* [Routing](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Routing)
 * [Refactor Into Modules](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Refactor-into-modules)
 
 ## Wrapping up
