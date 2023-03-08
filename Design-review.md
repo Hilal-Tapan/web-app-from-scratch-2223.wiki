@@ -1,7 +1,7 @@
 ### Design review
 Whitney:
 
-* Super leuke interface.
+* "Super leuke interface."
 * Klikt op about en leest het door.
 * Er staat geen tekst bij de about.
 
