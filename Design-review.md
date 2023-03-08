@@ -1,10 +1,11 @@
 ### Design review
 Whitney:
-Super leuke interface
-Klikt op about en leest het door
-Er staat geen tekst bij de about
 
-Gaat terug naar home en klikt op shuffle
-“Zoo cutee!”
+* Super leuke interface.
+* Klikt op about en leest het door.
+* Er staat geen tekst bij de about.
 
-Lijkt de app goed te gebruiken en de ui te snappen
+* Gaat terug naar home en klikt op shuffle
+* “Zoo cutee!”
+
+* Lijkt de app goed te gebruiken en de ui te snappen
