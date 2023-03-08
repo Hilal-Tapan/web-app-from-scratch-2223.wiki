@@ -9,3 +9,5 @@ Whitney:
 * “Zoo cutee!”
 
 * Lijkt de app goed te gebruiken en de ui te snappen
+
+Ze ging goed door de interface heen en begreep alles. Dit vond ik fijn.
