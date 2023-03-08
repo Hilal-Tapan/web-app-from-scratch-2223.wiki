@@ -10,6 +10,5 @@
 
 ## Wrapping up
 * [Design review](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/design-review)
-* [Code review](https://github.com/Hilal-Tapan/web-app-from-scratch-2223/wiki/Code-review)
 
 
